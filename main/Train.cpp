@@ -26,7 +26,7 @@ void Train::showTrain() const
 string Train::getNumber() const
 {
 	return number;
-}
+} 
 
 
 Time Train::getDepartureTime() const
