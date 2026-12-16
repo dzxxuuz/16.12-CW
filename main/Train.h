@@ -19,5 +19,6 @@ public:
 	string getDestinationStation()const;
 
 	void setNumber(string number);
+
 };
 
