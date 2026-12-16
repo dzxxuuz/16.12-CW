@@ -20,5 +20,6 @@ public:
 
 	void setNumber(string number);
 
+	bool operator<(const Train& right)const&;
 };
 

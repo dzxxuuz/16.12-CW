@@ -43,3 +43,10 @@ void Train::setNumber(string number)
 {
 	this->number = number;
 }
+
+bool Train::operator<(const Train& right) const&
+{
+	if (this->departureTime < right.departureTime) return true;
+	else if (this->departureTime == right.departureTime && this->number < right.number) return true; 
+	else return false;
+}
