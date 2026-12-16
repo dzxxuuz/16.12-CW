@@ -50,3 +50,8 @@ bool Train::operator<(const Train& right) const&
 	else if (this->departureTime == right.departureTime && this->number < right.number) return true; 
 	else return false;
 }
+
+bool Train::operator==(const string& number) const&
+{
+	return this->number == number;
+}

@@ -21,5 +21,6 @@ public:
 	void setNumber(string number);
 
 	bool operator<(const Train& right)const&;
+	bool operator==(const string& number)const&;
 };
 

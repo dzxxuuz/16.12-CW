@@ -73,7 +73,7 @@ public:
 		}
 	}
 
-	Node<U>* search(U value) {
+	Node<U>* search(U value) { 
 		Node<U>* p = root;
 
 		while (p != nullptr) {

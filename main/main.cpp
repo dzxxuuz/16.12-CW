@@ -2,6 +2,7 @@
 #include "BinTree.h"
 #include "Train.h"
 #include <set>
+#include <algorithm>
 using namespace std;
 int main()
 {
@@ -42,7 +43,28 @@ int main()
 		p->showTrain();
 	}
 
+	cout << "==============================" << endl;
+	string numberToSearch;
+	cout << "Enter train number to search: \n";
 
+	cin >> numberToSearch;
+
+	auto it = std::find_if(trains.begin(), trains.end(), [numberToSearch](const Train& train) { 
+		return train == numberToSearch;
+	});
+	if (it == trains.end()) {
+		cout << "Train not found." << endl;
+	}
+	else {
+		cout << "Canceled: " << it->getNumber() << endl;
+		trains.erase(it);
+	}
+
+	cout << "==============================" << endl;
+
+	for (auto p = trains.begin(); p != trains.end(); ++p) {
+		p->showTrain();
+	}
 	return 0;
 	}
 
